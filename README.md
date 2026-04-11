@@ -27,7 +27,7 @@ Real-time global wildfire tracking powered by the [NASA EONET API](https://eonet
 ### Install & Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/wildfire-tracker.git
+git clone https://github.com/idklevi/wildfire-tracker.git
 cd wildfire-tracker
 npm install
 npm start
