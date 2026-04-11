@@ -1,0 +1,121 @@
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-secondary);
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.controls-group {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ctrl-label {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.ctrl-select {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 8px;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.ctrl-select:hover,
+.ctrl-select:focus {
+  border-color: var(--fire);
+}
+
+.ctrl-search {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 10px;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  width: 160px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.ctrl-search::placeholder {
+  color: var(--text-muted);
+}
+
+.ctrl-search:focus {
+  border-color: var(--fire);
+}
+
+.ctrl-toggle {
+  display: flex;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.ctrl-toggle .ctrl-btn {
+  border: none;
+  border-radius: 0;
+  border-right: 1px solid var(--border-strong);
+}
+
+.ctrl-toggle .ctrl-btn:last-child {
+  border-right: none;
+}
+
+.ctrl-btn {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.ctrl-btn:hover {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.ctrl-btn.active {
+  background: var(--fire);
+  color: #fff;
+  border-color: var(--fire);
+}
+
+.ctrl-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.ctrl-refresh {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .controls-search { display: none; }
+  .ctrl-label { display: none; }
+  .ctrl-refresh { margin-left: 0; }
+}
