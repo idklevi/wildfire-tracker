@@ -9,7 +9,7 @@ Real-time global wildfire tracking powered by the [NASA EONET API](https://eonet
 ## Features
 
 - **Live NASA data** — pulls from EONET v3 wildfire category, up to 500 events
-- **Interactive map** — dark-themed CartoDB map with heatmap (circle) or pin marker modes
+- **Interactive map** — dark-themed OpenStreetMap map (no key needed) with heatmap (circle) or pin marker modes
 - **Filters** — by time period (7 days → 1 year), status (active / resolved), and name search
 - **Event list** — scrollable list with coordinates, dates, and source attribution
 - **Click to fly** — click any event row or map marker to fly to that fire's location

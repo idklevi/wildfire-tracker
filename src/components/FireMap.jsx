@@ -23,16 +23,23 @@ export default function FireMap({ events, selectedId, mapMode, onSelectEvent, fl
     });
 
     L.tileLayer(
-      'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+      'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
       {
         attribution:
-          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/">CARTO</a>',
-        subdomains: 'abcd',
-        maxZoom: 20,
+          '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+        className: 'fire-map-tiles',
+        maxZoom: 19,
       }
     ).addTo(map);
 
     mapInstanceRef.current = map;
+  }, []);
+
+  // The container can change size after the map is created, which leaves blank tiles
+  useEffect(() => {
+    const observer = new ResizeObserver(() => mapInstanceRef.current?.invalidateSize());
+    observer.observe(mapRef.current);
+    return () => observer.disconnect();
   }, []);
 
   // Fly to selected event

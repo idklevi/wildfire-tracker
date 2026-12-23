@@ -4,6 +4,11 @@
   border-bottom: 1px solid var(--border);
 }
 
+/* OpenStreetMap tiles are light; darken them to match the app */
+.fire-map-tiles .leaflet-tile {
+  filter: invert(0.9) grayscale(1) brightness(0.8);
+}
+
 /* Marker styles injected via L.divIcon html */
 .fire-marker {
   width: 12px;
